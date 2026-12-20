@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tru2U Hauling &amp; Cleanouts</title>
+<meta name="claude:search" content="One-page website for Tru2U Hauling and Cleanouts, a local service business in Millerstown, Pennsylvania offering junk removal, hauling, cleanouts, handyman work, mobile mechanic visits, lawn service and mowing. Visitors read the services and hours, then call or text to book. Simple, clean look in beige and navy with black and white accents.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ece5d6; --surface:#ffffff; --ink:#161616; --muted:#5a5648; --navy:#14213d; --on-navy:#f4efe3; --line:#cfc6b2;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0f1830; --surface:#17233f; --ink:#f4efe3; --muted:#b9b29f; --navy:#ece5d6; --on-navy:#14213d; --line:#2b3a5e; color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1830; --surface:#17233f; --ink:#f4efe3; --muted:#b9b29f; --navy:#ece5d6; --on-navy:#14213d; --line:#2b3a5e; color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:1.0625rem;line-height:1.55}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.brand{font-weight:800;font-stretch:85%;font-size:1.2rem;text-decoration:none;color:var(--navy)}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--navy);transition:transform .12s}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:var(--navy);color:var(--on-navy)}
+.btn-line{background:transparent;color:var(--navy)}
+.hero{padding:4.5rem 0 4rem}
+h1{font-size:clamp(2.6rem,8vw,5.6rem);line-height:.98;font-weight:900;font-stretch:75%;letter-spacing:-.01em;margin:0 0 1.25rem;color:var(--navy);max-width:14ch}
+.lede{font-size:1.2rem;max-width:34rem;color:var(--muted);margin:0 0 1.25rem}
+.hours-line{margin:0 0 1rem;font-weight:600}
+.hours-line span{display:inline-block;margin-right:1.25rem}
+.emergency{margin:0 0 2rem;padding-left:.9rem;border-left:4px solid var(--navy);font-weight:700;max-width:34rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;font-stretch:80%;margin:0 0 1.75rem;color:var(--navy)}
+.group{display:grid;grid-template-columns:minmax(0,12rem) 1fr;gap:1rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+.group:last-child{border-bottom:1px solid var(--line)}
+.group h3{margin:0;font-size:1.15rem;font-weight:800}
+.group ul{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.group li strong{display:block;font-size:1.1rem}
+.group li span{color:var(--muted)}
+.contact{background:var(--navy);color:var(--on-navy);border-top:0}
+.contact h2{color:var(--on-navy)}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.contact .phone{font-size:clamp(2rem,6vw,3rem);font-weight:900;font-stretch:80%;text-decoration:none;display:block;margin-bottom:1.25rem}
+.contact .btn{border-color:var(--on-navy)}
+.contact .btn-solid{background:var(--on-navy);color:var(--navy)}
+.contact .btn-line{color:var(--on-navy)}
+table{border-collapse:collapse;width:100%;max-width:24rem}
+th,td{text-align:left;padding:.7rem 0;border-bottom:1px solid rgba(244,239,227,.3);font-weight:500}
+td{text-align:right;font-weight:700}
+footer{padding:1.5rem 0;color:var(--muted);font-size:.95rem}
+@media (max-width:720px){
+  .group{grid-template-columns:1fr}
+  .contact .grid{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.5rem}
+  .bar .btn{padding:.6rem 1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Tru2U Hauling &amp; Cleanouts</a>
+    <a class="btn btn-solid" href="tel:+17177140524">Call 717-714-0524</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>We haul it, fix it, and mow it.</h1>
+    <p class="lede">Local in Millerstown, PA, serving anywhere within 2 hours. Junk removal, cleanouts, handyman work, mobile mechanic visits, and lawn care. Call or text for a quote.</p>
+    <p class="hours-line"><strong>Calling hours:</strong> <span>Mon–Wed 4:30–8 pm</span> <span>Thu–Sat 12–8 pm</span></p>
+    <p class="emergency">Emergency services available. Call or text us to ask.</p>
+    <div class="cta">
+      <a class="btn btn-solid" href="tel:+17177140524">Call us</a>
+      <a class="btn btn-line" href="sms:+17177140524">Text us</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="group">
+        <h3>Haul it away</h3>
+        <ul>
+          <li><strong>Junk removal</strong><span>Furniture, appliances, yard waste, and anything else you want gone.</span></li>
+          <li><strong>Hauling</strong><span>We load up and take your items where they need to go.</span></li>
+          <li><strong>Cleanouts</strong><span>Garages, basements, attics, sheds, and whole-property cleanups.</span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Fix it</h3>
+        <ul>
+          <li><strong>Handyman services</strong><span>Repairs and small projects around the house.</span></li>
+          <li><strong>Mobile mechanic</strong><span>We come to you, so your vehicle stays put.</span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Outside</h3>
+        <ul>
+          <li><strong>Lawn service</strong><span>Keep your yard tidy and healthy.</span></li>
+          <li><strong>Mowing</strong><span>One-time or regular cuts.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap grid">
+      <div>
+        <h2>Get a quote</h2>
+        <a class="phone" href="tel:+17177140524">717-714-0524</a>
+        <div class="cta">
+          <a class="btn btn-solid" href="tel:+17177140524">Call</a>
+          <a class="btn btn-line" href="sms:+17177140524">Text</a>
+        </div>
+      </div>
+      <div>
+        <h2>Calling hours</h2>
+        <table>
+          <tr><th scope="row">Monday to Wednesday</th><td>4:30 pm – 8 pm</td></tr>
+          <tr><th scope="row">Thursday to Saturday</th><td>12 pm – 8 pm</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© Tru2U Hauling &amp; Cleanouts. Local in Millerstown, PA, serving anywhere within a 2-hour radius. Call or text 717-714-0524.</div>
+</footer>
+</body>
+</html>
